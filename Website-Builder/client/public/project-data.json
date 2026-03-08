@@ -1,0 +1,149 @@
+{
+  "pages": [
+    {
+      "id": "page-home",
+      "name": "Home",
+      "route": "/",
+      "componentCount": 4,
+      "nodes": [
+        {
+          "id": "root-1",
+          "type": "element",
+          "name": "div",
+          "props": { "className": "min-h-screen bg-background" },
+          "children": [
+            {
+              "id": "comp-1",
+              "type": "component",
+              "name": "Navbar",
+              "props": {},
+              "children": []
+            },
+            {
+              "id": "comp-2",
+              "type": "component",
+              "name": "Hero",
+              "props": {
+                "title": "Build Faster",
+                "subtitle": "The premium visual editor for React",
+                "ctaText": "Get Started",
+                "variant": "primary"
+              },
+              "children": [],
+              "assets": ["asset-hero"]
+            },
+            {
+              "id": "comp-3",
+              "type": "component",
+              "name": "Features",
+              "props": {},
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page-about",
+      "name": "About",
+      "route": "/about",
+      "componentCount": 2,
+      "nodes": [
+        {
+          "id": "root-2",
+          "type": "element",
+          "name": "div",
+          "props": { "className": "min-h-screen bg-background" },
+          "children": [
+            {
+              "id": "comp-4",
+              "type": "component",
+              "name": "Navbar",
+              "props": {},
+              "children": []
+            },
+            {
+              "id": "comp-5",
+              "type": "component",
+              "name": "Team",
+              "props": {},
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "components": [
+    {
+      "id": "c-navbar",
+      "name": "Navbar",
+      "source": "src/components/Navbar.tsx",
+      "props": [],
+      "previewImage": "/assets/preview-navbar.png"
+    },
+    {
+      "id": "c-hero",
+      "name": "Hero",
+      "source": "src/components/Hero.tsx",
+      "props": [
+        { "name": "title", "type": "string", "value": "Welcome" },
+        { "name": "subtitle", "type": "string", "value": "Start building" },
+        { "name": "ctaText", "type": "string", "value": "Click me" },
+        { "name": "variant", "type": "select", "value": "primary", "options": ["primary", "secondary", "outline"] }
+      ]
+    },
+    {
+      "id": "c-features",
+      "name": "Features",
+      "source": "src/components/Features.tsx",
+      "props": []
+    },
+    {
+      "id": "c-team",
+      "name": "Team",
+      "source": "src/components/Team.tsx",
+      "props": []
+    },
+    {
+      "id": "c-card",
+      "name": "Card",
+      "source": "src/components/ui/Card.tsx",
+      "props": [
+        { "name": "title", "type": "string", "value": "Card Title" }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "asset-hero",
+      "name": "hero-illustration.png",
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop",
+      "path": "src/assets/hero-illustration.png",
+      "usedCount": 1
+    },
+    {
+      "id": "asset-logo",
+      "name": "logo.svg",
+      "type": "icon",
+      "url": "/vite.svg",
+      "path": "src/assets/logo.svg",
+      "usedCount": 2
+    }
+  ],
+  "files": [
+    {
+      "id": "f-hero",
+      "name": "Hero.tsx",
+      "path": "src/components/Hero.tsx",
+      "content": "import React from 'react';\n\nexport function Hero({ title, subtitle, ctaText }) {\n  return (\n    <div className=\"py-20 text-center\">\n      <h1 className=\"text-4xl font-bold\">{title}</h1>\n      <p className=\"mt-4 text-muted-foreground\">{subtitle}</p>\n      <button className=\"mt-8 px-6 py-2 bg-primary text-white rounded\">\n        {ctaText}\n      </button>\n    </div>\n  );\n}"
+    },
+    {
+      "id": "f-navbar",
+      "name": "Navbar.tsx",
+      "path": "src/components/Navbar.tsx",
+      "content": "export function Navbar() { return <nav className=\"p-4 border-b\">Logo</nav>; }"
+    }
+  ]
+}
